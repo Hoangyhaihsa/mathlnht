@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mathlnht"
+version = "0.1.0"
+description = "Thu vien toan hoc Python voi API tieng Viet"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { file = "LICENSE" }
+authors = [{ name = "Hoangyhaihsa" }]
+keywords = ["math", "mathematics", "vietnamese", "education"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "build>=1"]
+
+[project.scripts]
+mathlnht = "mathlnht.__main__:main"
+help-lnht = "mathlnht.__main__:main"
+
+[tool.setuptools]
+packages = ["mathlnht"]
