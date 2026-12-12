@@ -5,8 +5,7 @@ from __future__ import annotations
 import math as _math
 import random as _random
 import statistics as _statistics
-from collections import Counter
-from typing import Iterable, Sequence
+from collections import Counter as _Counter
 
 __version__ = "0.1.0"
 
@@ -43,6 +42,21 @@ def log(x, co_so=_math.e):
     if x <= 0:
         raise ValueError("So can logarit phai duong")
     return _math.log(x, co_so)
+
+
+def sin(x):
+    """Sin cua goc x tinh bang radian."""
+    return _math.sin(x)
+
+
+def cos(x):
+    """Cos cua goc x tinh bang radian."""
+    return _math.cos(x)
+
+
+def tan(x):
+    """Tan cua goc x tinh bang radian."""
+    return _math.tan(x)
 
 
 def gt(n):
@@ -279,7 +293,7 @@ def bang_uoc(n):
 
 
 def bang_tan_so(ds):
-    return dict(Counter(ds))
+    return dict(_Counter(ds))
 
 
 _HUONG_DAN = {
@@ -290,6 +304,8 @@ _HUONG_DAN = {
         "log(x, co_so=E)": "Logarit co so co_so.",
         "gt(n)": "Giai thua n!.",
         "tron(x)": "Lam tron den so nguyen gan nhat.",
+        "tuyet_doi(x)": "Gia tri tuyet doi.",
+        "sin(x), cos(x), tan(x)": "Ham luong giac; goc tinh bang radian.",
         "nguyen(x)": "Lay phan nguyen theo huong ve 0.",
     },
     "so_hoc": {
@@ -307,6 +323,11 @@ _HUONG_DAN = {
         "cap_so_nhan(a, q, n)": "Cap so nhan n phan tu.",
         "tong(ds), tich(ds)": "Tong va tich cac phan tu.",
         "sap_xep(ds, tang=True)": "Sap xep danh sach.",
+        "lon_nhat(ds), nho_nhat(ds)": "Gia tri lon nhat va nho nhat.",
+        "dem(ds)": "So phan tu cua day.",
+        "dao(ds)": "Dao nguoc day.",
+        "loc_chan(ds), loc_le(ds)": "Loc so chan va so le.",
+        "xoa_trung(ds)": "Xoa phan tu trung, giu thu tu dau tien.",
     },
     "ngau_nhien": {
         "ngau_nhien(a, b)": "So nguyen ngau nhien trong [a, b].",
